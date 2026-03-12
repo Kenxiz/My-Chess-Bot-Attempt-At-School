@@ -23,7 +23,7 @@ int main() {
     std::cout << "\n--- Starting Game! ---\n";
     
     // Depth is currently set to 3 for the bot searches
-    GameResult game = simulate_game(100, 4, std::nullopt, headers, human_side);
+    GameResult game = simulate_game(100, 5, std::nullopt, headers, human_side);
     
     std::cout << "\n--- Game Over ---" << std::endl;
     std::cout << "Result: " << game.result << " (" << game.reason << ")" << std::endl;
